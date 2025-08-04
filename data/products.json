@@ -1,0 +1,14 @@
+[
+  {
+    "barcode": "1234567890",
+    "name": "FanYogo Strawberry Yogurt",
+    "nutrition": {
+      "Sugar": "High",
+      "Fat": "Moderate",
+      "Salt": "Low",
+      "Sodium": "Low",
+      "Protein": "Low",
+      "Vitamin": "Low"
+    }
+  }
+]
